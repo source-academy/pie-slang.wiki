@@ -214,31 +214,3 @@ Pie provides induction principles for its built-in inductive types:
 ; Derive anything from a contradiction
 (ind-Absurd absurd target-type)
 ```
-
-## Common Patterns in Pie Proofs
-
-### Proof by Induction
-
-```scheme
-(claim property
-  (Π ((n Nat))
-     P(n)))
-
-(define property
-  (λ (n)
-    (ind-Nat n
-      (λ (k) P(k))          ; motive
-      base-case-proof       ; P(0)
-      (λ (k-1 ih) ...))))   ; inductive step using ih : P(k-1)
-```
-
-### Equality Reasoning Chain
-
-```scheme
-(trans
-  (replace eq1 motive1 base1)
-  (trans
-    (cong eq2 f)
-    (symm eq3)))
-```
-
