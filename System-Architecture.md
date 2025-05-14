@@ -44,9 +44,9 @@ Key files:
 Input String → Scheme Lexer → Scheme Parser → Pie Parser → Source AST
 ```
 
-### Type System
+### Components
 
-#### Source Type
+#### Source
 
 Source represents the original syntax as written by the programmer:
 - Contains location information for error reporting
@@ -56,7 +56,7 @@ Source represents the original syntax as written by the programmer:
 Key files:
 - `src/pie_interpreter/types/source.ts`
 
-#### Core Type
+#### Core
 
 Core represents the elaborated, fully type-checked expressions:
 - Focused on evaluation and normalization
@@ -65,7 +65,7 @@ Core represents the elaborated, fully type-checked expressions:
 Key files:
 - `src/pie_interpreter/types/core.ts`
 
-#### Value Type
+#### Value
 
 Value represents the semantic meaning of expressions during evaluation:
 - Captures runtime values during type checking and execution
