@@ -4,7 +4,7 @@ Welcome to the Pie Interpreter Wiki! This project implements the Pie language as
 
 ## Quick Navigation
 
-### [Pie Language Overview](Language-Overview)
+### [Pie Language Overview](Pie-Language-Overview)
 
 An introduction to the Pie language for users with experience in other theorem provers.
 
