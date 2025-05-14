@@ -44,7 +44,7 @@ Key files:
 Input String → Scheme Lexer → Scheme Parser → Pie Parser → Source AST
 ```
 
-### Components
+### Main Components
 
 #### Source
 
